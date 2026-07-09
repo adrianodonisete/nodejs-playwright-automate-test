@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "playwright test"
+    "test": "playwright test",
+    "test:nodebr": "playwright test tests/nodebr-form.spec.ts --headed --timeout=120000"
   },
   "keywords": [],
   "author": "",
